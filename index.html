@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="uz">
+<html lang="uz" data-language="uz">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Honey — sifatli va qulay salfetkalar. 15, 36 va 120 dona paketlar." />
+    <meta name="description" content="Honey — sifatli va qulay salfetkalar. 15, 36 va 120 dona paketlar." data-i18n-meta="metaDescription" />
     <meta name="theme-color" content="#fffaf1" />
-    <title>Honey — Har kuni uchun sifatli salfetka</title>
+    <title data-i18n="pageTitle">Honey — Har kun uchun sifatli salfetka</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -14,27 +14,38 @@
   <body>
     <header class="site-header">
       <div class="container nav">
-        <a class="brand" href="#top" aria-label="Honey Kids Baby bosh sahifasi">
+        <a class="brand" href="#top" aria-label="Honey Kids Baby bosh sahifasi" data-i18n-aria="brandAria">
           <img class="brand-logo" src="./honey-logo.png" alt="Honey Kids Baby" />
         </a>
 
-        <button class="menu-button" type="button" aria-label="Menyuni ochish" aria-expanded="false">
+        <button class="menu-button" type="button" aria-label="Menyuni ochish" aria-expanded="false" data-i18n-aria="menuAria">
           <span></span><span></span><span></span>
         </button>
 
-        <nav class="nav-links" aria-label="Asosiy menyu">
-          <a href="#products">Mahsulotlar</a>
-          <a href="#features">Nega Honey?</a>
-          <a href="#about">Biz haqimizda</a>
-          <a id="blog-link" href="#" target="_blank" rel="noopener">My Blog</a>
+        <nav class="nav-links" aria-label="Asosiy menyu" data-i18n-aria="mainMenuAria">
+          <a href="#products" data-i18n="products">Mahsulotlar</a>
+          <a href="#features" data-i18n="whyHoney">Nega Honey?</a>
+          <a href="#about" data-i18n="aboutUs">Biz haqimizda</a>
+          <a id="blog-link" href="https://rakhmanov-afk.github.io/MyBlog/" target="_blank" rel="noopener">My Blog</a>
         </nav>
 
         <div class="nav-actions">
+          <div class="language-picker" id="language-picker">
+            <button class="language-toggle" id="language-toggle" type="button" aria-label="Til" aria-haspopup="listbox" aria-expanded="false" data-i18n-aria="languageAria">
+              <span id="language-current">UZ</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+            </button>
+            <div class="language-menu" id="language-menu" role="listbox" aria-label="Til" data-i18n-aria="languageAria">
+              <button type="button" role="option" data-language-option="uz" aria-selected="true"><span>UZ</span><small>O‘zbekcha</small></button>
+              <button type="button" role="option" data-language-option="ru" aria-selected="false"><span>RU</span><small>Русский</small></button>
+              <button type="button" role="option" data-language-option="en" aria-selected="false"><span>EN</span><small>English</small></button>
+            </div>
+          </div>
           <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Qorong‘i rejim">
             <svg class="sun-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
             <svg class="moon-icon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
           </button>
-          <button class="button button-small button-dark open-order" type="button">Buyurtma berish</button>
+          <button class="button button-small button-dark open-order" type="button" data-i18n="order">Buyurtma berish</button>
         </div>
       </div>
     </header>
@@ -45,37 +56,37 @@
         <div class="hero-orb hero-orb-two"></div>
         <div class="container hero-grid">
           <div class="hero-copy">
-            <span class="eyebrow"><span></span> Toza, yumshoq, har doim yoningizda</span>
-            <h1>Har bir kuningizni <em>toza</em> boshlang.</h1>
-            <p>Honey salfetkalari — uyda, ishda va yo‘lda qulaylik uchun yaratilgan. Sifatli material, nafis dizayn va mos paket hajmlari.</p>
+            <span class="eyebrow"><span></span> <span data-i18n="heroEyebrow">Toza, yumshoq, har doim yoningizda</span></span>
+            <h1 data-i18n-html="heroTitle">Har bir kuningizni <em>toza</em> boshlang.</h1>
+            <p data-i18n="heroText">Honey salfetkalari — uyda, ishda va yo‘lda qulaylik uchun yaratilgan. Sifatli material, nafis dizayn va mos paket hajmlari.</p>
             <div class="hero-actions">
               <button class="button button-accent open-order" type="button">
-                Hozir buyurtma berish
+                <span data-i18n="orderNow">Hozir buyurtma berish</span>
                 <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
               </button>
-              <a class="button button-ghost" id="product-images-link" href="#" target="_blank" rel="noopener">Mahsulotlar rasmi</a>
+              <a class="button button-ghost" id="product-images-link" href="#" target="_blank" rel="noopener" data-i18n="productImages">Mahsulotlar rasmi</a>
             </div>
             <div class="hero-proof">
               <div class="avatars"><span>H</span><span>O</span><span>N</span></div>
-              <div><strong>1 200+ mijoz</strong><span>Honey ni tanlagan</span></div>
+              <div><strong data-i18n="customers">1 200+ mijoz</strong><span data-i18n="customersSubtitle">Honey ni tanlagan</span></div>
             </div>
           </div>
 
           <div class="hero-product">
             <div class="product-visual">
-              <span class="floating-label label-top">Yumshoq</span>
-              <span class="floating-label label-bottom">Sifatli</span>
+              <span class="floating-label label-top" data-i18n="soft">Yumshoq</span>
+              <span class="floating-label label-bottom" data-i18n="quality">Sifatli</span>
               <div class="pack pack-back"><div class="pack-brand">HONEY</div><div class="pack-lines"></div></div>
               <div class="pack pack-front">
-                <span class="pack-kicker">Premium salfetka</span>
+                <span class="pack-kicker" data-i18n="premiumTissue">Premium salfetka</span>
                 <div class="pack-brand">HONEY</div>
                 <div class="pack-figure"><span class="leaf leaf-left"></span><span class="leaf leaf-right"></span><span class="honey-drop"></span></div>
-                <strong>120 dona</strong>
+                <strong data-i18n="pieces120">120 dona</strong>
               </div>
             </div>
             <div class="hero-mini-card">
               <span class="mini-icon">✓</span>
-              <div><strong>Chiroyli va qulay</strong><span>Har bir paket uchun</span></div>
+              <div><strong data-i18n="beautifulConvenient">Chiroyli va qulay</strong><span data-i18n="forEveryPack">Har bir paket uchun</span></div>
             </div>
           </div>
         </div>
@@ -83,43 +94,76 @@
 
       <section class="trust-strip">
         <div class="container trust-grid">
-          <div><strong>3</strong><span>Turdagi paket</span></div>
-          <div><strong>100%</strong><span>Toza material</span></div>
-          <div><strong>Qulay</strong><span>Buyurtma</span></div>
+          <div><strong>3</strong><span data-i18n="packTypes">Turdagi paket</span></div>
+          <div><strong>100%</strong><span data-i18n="cleanMaterial">Toza material</span></div>
+          <div><strong data-i18n="convenient">Qulay</strong><span data-i18n="orderText">Buyurtma</span></div>
         </div>
       </section>
 
       <section class="section products-section" id="products">
         <div class="container">
           <div class="section-heading">
-            <div><span class="section-kicker">Mahsulotlar</span><h2>O‘zingizga mos paketni tanlang</h2></div>
-            <p>Har bir paket kundalik foydalanish uchun qulay hajmda ishlab chiqarilgan.</p>
+            <div><span class="section-kicker" data-i18n="products">Mahsulotlar</span><h2 data-i18n="choosePack">O‘zingizga mos paketni tanlang</h2></div>
+            <p data-i18n="choosePackText">Har bir paket kundalik foydalanish uchun qulay hajmda ishlab chiqarilgan.</p>
           </div>
 
           <div class="product-grid">
             <article class="product-card" data-product="Kichkina paket — 15 dona">
-              <div class="product-card-top"><span class="package-size">15</span><span class="product-badge">Kichkina</span></div>
-              <div class="mini-pack mini-pack-small"><div class="mini-pack-brand">HONEY</div><span>15 dona</span></div>
-              <h3>Kichkina paket</h3>
-              <p>Sumka yoki kichik xaltacha uchun eng qulay variant.</p>
-              <div class="product-footer"><span><strong>15</strong> dona</span><button class="round-button open-order" type="button" aria-label="Kichkina paket buyurtma berish">→</button></div>
+              <div class="product-card-top"><span class="package-size">15</span><span class="product-badge" data-i18n="small">Kichkina</span></div>
+              <div class="product-carousel" data-carousel aria-label="Kichkina salfetka rasmlari" data-i18n-aria="smallImagesAria">
+                <div class="carousel-track">
+                  <div class="carousel-slide is-active"><span class="carousel-placeholder" data-i18n="imageNumber" data-i18n-number="1">1-rasm</span><img src="./images/kichkina-1.jpg" alt="Kichkina paket — 1-rasm" onerror="this.hidden=true" /></div>
+                  <div class="carousel-slide"><span class="carousel-placeholder" data-i18n="imageNumber" data-i18n-number="2">2-rasm</span><img src="./images/kichkina-2.jpg" alt="Kichkina paket — 2-rasm" onerror="this.hidden=true" /></div>
+                  <div class="carousel-slide"><span class="carousel-placeholder" data-i18n="imageNumber" data-i18n-number="3">3-rasm</span><img src="./images/kichkina-3.jpg" alt="Kichkina paket — 3-rasm" onerror="this.hidden=true" /></div>
+                  <div class="carousel-slide"><span class="carousel-placeholder" data-i18n="imageNumber" data-i18n-number="4">4-rasm</span><img src="./images/kichkina-4.jpg" alt="Kichkina paket — 4-rasm" onerror="this.hidden=true" /></div>
+                  <div class="carousel-slide"><span class="carousel-placeholder" data-i18n="imageNumber" data-i18n-number="5">5-rasm</span><img src="./images/kichkina-5.jpg" alt="Kichkina paket — 5-rasm" onerror="this.hidden=true" /></div>
+                </div>
+                <button class="carousel-button carousel-prev" type="button" aria-label="Oldingi rasm" data-i18n-aria="previousImageAria">‹</button>
+                <button class="carousel-button carousel-next" type="button" aria-label="Keyingi rasm" data-i18n-aria="nextImageAria">›</button>
+                <div class="carousel-dots" aria-label="Rasm tanlash" data-i18n-aria="selectImageAria"></div>
+              </div>
+              <h3 data-i18n="smallPack">Kichkina paket</h3>
+              <p data-i18n="smallPackText">Sumka yoki kichik xaltacha uchun eng qulay variant.</p>
+              <div class="product-footer"><span><strong>15</strong> <span data-i18n="pieces">dona</span></span><button class="round-button open-order" type="button" aria-label="Kichkina paket buyurtma berish" data-i18n-aria="smallOrderAria">→</button></div>
             </article>
 
             <article class="product-card featured" data-product="O‘rtacha paket — 36 dona">
-              <span class="popular-label">Eng mashhur</span>
-              <div class="product-card-top"><span class="package-size">36</span><span class="product-badge">O‘rtacha</span></div>
-              <div class="mini-pack mini-pack-medium"><div class="mini-pack-brand">HONEY</div><span>36 dona</span></div>
-              <h3>O‘rtacha paket</h3>
-              <p>Uy va ish uchun kundalik foydalanishga ideal.</p>
-              <div class="product-footer"><span><strong>36</strong> dona</span><button class="round-button open-order" type="button" aria-label="O‘rtacha paket buyurtma berish">→</button></div>
+              <span class="popular-label" data-i18n="new">Yangi</span>
+              <div class="product-card-top"><span class="package-size">36</span><span class="product-badge" data-i18n="medium">O‘rtacha</span></div>
+              <div class="product-carousel" data-carousel aria-label="O‘rtacha salfetka rasmlari" data-i18n-aria="mediumImagesAria">
+                <div class="carousel-track">
+                  <div class="carousel-slide is-active"><span class="carousel-placeholder" data-i18n="imageNumber" data-i18n-number="1">1-rasm</span><img src="./images/ortacha-1.jpg" alt="O‘rtacha paket — 1-rasm" onerror="this.hidden=true" /></div>
+                  <div class="carousel-slide"><span class="carousel-placeholder" data-i18n="imageNumber" data-i18n-number="2">2-rasm</span><img src="./images/ortacha-2.jpg" alt="O‘rtacha paket — 2-rasm" onerror="this.hidden=true" /></div>
+                  <div class="carousel-slide"><span class="carousel-placeholder" data-i18n="imageNumber" data-i18n-number="3">3-rasm</span><img src="./images/ortacha-3.jpg" alt="O‘rtacha paket — 3-rasm" onerror="this.hidden=true" /></div>
+                  <div class="carousel-slide"><span class="carousel-placeholder" data-i18n="imageNumber" data-i18n-number="4">4-rasm</span><img src="./images/ortacha-4.jpg" alt="O‘rtacha paket — 4-rasm" onerror="this.hidden=true" /></div>
+                  <div class="carousel-slide"><span class="carousel-placeholder" data-i18n="imageNumber" data-i18n-number="5">5-rasm</span><img src="./images/ortacha-5.jpg" alt="O‘rtacha paket — 5-rasm" onerror="this.hidden=true" /></div>
+                </div>
+                <button class="carousel-button carousel-prev" type="button" aria-label="Oldingi rasm" data-i18n-aria="previousImageAria">‹</button>
+                <button class="carousel-button carousel-next" type="button" aria-label="Keyingi rasm" data-i18n-aria="nextImageAria">›</button>
+                <div class="carousel-dots" aria-label="Rasm tanlash" data-i18n-aria="selectImageAria"></div>
+              </div>
+              <h3 data-i18n="mediumPack">O‘rtacha paket</h3>
+              <p data-i18n="mediumPackText">Uy va ish uchun kundalik foydalanishga ideal.</p>
+              <div class="product-footer"><span><strong>36</strong> <span data-i18n="pieces">dona</span></span><button class="round-button open-order" type="button" aria-label="O‘rtacha paket buyurtma berish" data-i18n-aria="mediumOrderAria">→</button></div>
             </article>
 
             <article class="product-card" data-product="Katta paket — 120 dona">
-              <div class="product-card-top"><span class="package-size">120</span><span class="product-badge">Katta</span></div>
-              <div class="mini-pack mini-pack-large"><div class="mini-pack-brand">HONEY</div><span>120 dona</span></div>
-              <h3>Katta paket</h3>
-              <p>Oilaviy foydalanish va uzoq muddat uchun.</p>
-              <div class="product-footer"><span><strong>120</strong> dona</span><button class="round-button open-order" type="button" aria-label="Katta paket buyurtma berish">→</button></div>
+              <div class="product-card-top"><span class="package-size">120</span><span class="product-badge" data-i18n="large">Katta</span></div>
+              <div class="product-carousel" data-carousel aria-label="Katta salfetka rasmlari" data-i18n-aria="largeImagesAria">
+                <div class="carousel-track">
+                  <div class="carousel-slide is-active"><span class="carousel-placeholder" data-i18n="imageNumber" data-i18n-number="1">1-rasm</span><img src="./images/katta-1.jpg" alt="Katta paket — 1-rasm" onerror="this.hidden=true" /></div>
+                  <div class="carousel-slide"><span class="carousel-placeholder" data-i18n="imageNumber" data-i18n-number="2">2-rasm</span><img src="./images/katta-2.jpg" alt="Katta paket — 2-rasm" onerror="this.hidden=true" /></div>
+                  <div class="carousel-slide"><span class="carousel-placeholder" data-i18n="imageNumber" data-i18n-number="3">3-rasm</span><img src="./images/katta-3.jpg" alt="Katta paket — 3-rasm" onerror="this.hidden=true" /></div>
+                  <div class="carousel-slide"><span class="carousel-placeholder" data-i18n="imageNumber" data-i18n-number="4">4-rasm</span><img src="./images/katta-4.jpg" alt="Katta paket — 4-rasm" onerror="this.hidden=true" /></div>
+                  <div class="carousel-slide"><span class="carousel-placeholder" data-i18n="imageNumber" data-i18n-number="5">5-rasm</span><img src="./images/katta-5.jpg" alt="Katta paket — 5-rasm" onerror="this.hidden=true" /></div>
+                </div>
+                <button class="carousel-button carousel-prev" type="button" aria-label="Oldingi rasm" data-i18n-aria="previousImageAria">‹</button>
+                <button class="carousel-button carousel-next" type="button" aria-label="Keyingi rasm" data-i18n-aria="nextImageAria">›</button>
+                <div class="carousel-dots" aria-label="Rasm tanlash" data-i18n-aria="selectImageAria"></div>
+              </div>
+              <h3 data-i18n="largePack">Katta paket</h3>
+              <p data-i18n="largePackText">Oilaviy foydalanish va uzoq muddat uchun.</p>
+              <div class="product-footer"><span><strong>120</strong> <span data-i18n="pieces">dona</span></span><button class="round-button open-order" type="button" aria-label="Katta paket buyurtma berish" data-i18n-aria="largeOrderAria">→</button></div>
             </article>
           </div>
         </div>
@@ -128,15 +172,19 @@
       <section class="section features-section" id="features">
         <div class="container features-grid">
           <div class="features-copy">
-            <span class="section-kicker">Nega Honey?</span>
-            <h2>Har bir qog‘ozda sifat va e’tibor.</h2>
-            <p>Honey faqat salfetka emas — kundalik hayotingizdagi kichik, ammo muhim qulaylik.</p>
-            <a class="text-link" id="portfolio-link" href="#" target="_blank" rel="noopener">Portfolio’ni ko‘rish <span>→</span></a>
+            <span class="section-kicker" data-i18n="whyHoney">Nega Honey?</span>
+            <h2 data-i18n="qualityTitle">Har bir qog‘ozda sifat va e’tibor.</h2>
+            <p data-i18n="qualityText">
+              Honey faqat salfetka emas — kundalik hayotingizdagi kichik, ammo muhim qulaylik.
+              Har bir paket yumshoq material, toza qadoqlash va kundalik foydalanishga qulay hajm bilan tayyorlanadi.
+            </p>
+            <a class="text-link" id="portfolio-link" href="#" target="_blank" rel="noopener"><span data-i18n="viewPortfolio">Portfolio’ni ko‘rish</span> <span>→</span></a>
           </div>
           <div class="feature-list">
-            <article><span class="feature-number">01</span><div><h3>Yumshoq va nozik</h3><p>Teri uchun qulay, yumshoq qatlamli material.</p></div></article>
-            <article><span class="feature-number">02</span><div><h3>Toza va xavfsiz</h3><p>Gigiyenik qadoqlash va muntazam sifat nazorati.</p></div></article>
-            <article><span class="feature-number">03</span><div><h3>Har joyga mos</h3><p>Uy, maktab, ish yoki sayohat uchun qulay hajm.</p></div></article>
+            <article><span class="feature-number">01</span><div><h3 data-i18n="feature1Title">Yumshoq va nozik</h3><p data-i18n="feature1Text">Teriga zarar bermaydigan, yumshoq qatlamli material. Har bir salfetka qulay va nozik foydalanish uchun tayyorlanadi.</p></div></article>
+            <article><span class="feature-number">02</span><div><h3 data-i18n="feature2Title">Toza va xavfsiz</h3><p data-i18n="feature2Text">Gigiyenik qadoqlash, muntazam sifat nazorati va toza saqlash imkoniyati. Oila va bolalar uchun ishonchli tanlov.</p></div></article>
+            <article><span class="feature-number">03</span><div><h3 data-i18n="feature3Title">Har joyga mos</h3><p data-i18n="feature3Text">Uyda, maktabda, ishda yoki sayohatda foydalanish uchun qulay. Sumkaga sig‘adigan ixcham va amaliy paketlar.</p></div></article>
+            <article><span class="feature-number">04</span><div><h3 data-i18n="feature4Title">Uch xil hajm</h3><p data-i18n="feature4Text">15 dona kichkina, 36 dona o‘rtacha va 120 dona katta paket. Har bir ehtiyoj uchun mos variant mavjud.</p></div></article>
           </div>
         </div>
       </section>
@@ -145,18 +193,18 @@
         <div class="container about-card">
           <div class="about-art"><span class="about-ring"></span><span class="about-drop"></span><strong>H</strong></div>
           <div class="about-copy">
-            <span class="section-kicker">Honey haqida</span>
-            <h2>Kichik qulaylik, katta farq.</h2>
-            <p>Honey — kundalik hayot uchun sodda, ishonchli va nafis salfetkalar. Biz har bir mijoz uchun to‘g‘ri hajm va qulay narxni taklif qilamiz.</p>
-            <button class="button button-dark open-order" type="button">Buyurtma berish</button>
+            <span class="section-kicker" data-i18n="aboutHoney">Honey haqida</span>
+            <h2 data-i18n="aboutTitle">Kichik qulaylik, katta farq.</h2>
+            <p data-i18n="aboutText">Honey — kundalik hayot uchun sodda, ishonchli va nafis salfetkalar. Biz har bir mijoz uchun to‘g‘ri hajm va qulay narxni taklif qilamiz.</p>
+            <button class="button button-dark open-order" type="button" data-i18n="order">Buyurtma berish</button>
           </div>
         </div>
       </section>
 
       <section class="cta-section">
         <div class="container cta-card">
-          <div><span class="cta-kicker">Buyurtma uchun</span><h2>Honey’ni bugun sinab ko‘ring.</h2><p>Kerakli paketni tanlang, formani to‘ldiring — tez orada bog‘lanamiz.</p></div>
-          <button class="button button-accent open-order" type="button">Buyurtma berish →</button>
+          <div><span class="cta-kicker" data-i18n="forOrder">Buyurtma uchun</span><h2 data-i18n="tryHoney">Honey’ni bugun sinab ko‘ring.</h2><p data-i18n="tryHoneyText">Kerakli paketni tanlang, formani to‘ldiring — tez orada bog‘lanamiz.</p></div>
+          <button class="button button-accent open-order" type="button" data-i18n="orderArrow">Buyurtma berish →</button>
         </div>
       </section>
     </main>
@@ -165,34 +213,57 @@
       <div class="container footer-grid">
         <div>
           <a class="brand brand-footer" href="#top" aria-label="Honey Kids Baby bosh sahifasi"><img class="brand-logo" src="./honey-logo.png" alt="Honey Kids Baby" /></a>
-          <p>Har kuni uchun toza va qulay salfetkalar.</p>
+          <p data-i18n="footerText">Har kuni uchun toza va qulay salfetkalar.</p>
         </div>
-        <div><h3>Sahifalar</h3><a href="#products">Mahsulotlar</a><a href="#features">Nega Honey?</a><a id="footer-blog-link" href="#" target="_blank" rel="noopener">My Blog</a></div>
-        <div><h3>Bog‘lanish</h3><a href="tel:+998901234567">+998 91 525 54 46</a><a href="mailto:kapital_11@gmail.com">kapital_11@gmail.com</a><a id="footer-portfolio-link" href="#" target="_blank" rel="noopener">Portfolio</a></div>
+        <div><h3 data-i18n="pages">Sahifalar</h3><a href="#products" data-i18n="products">Mahsulotlar</a><a href="#features" data-i18n="whyHoney">Nega Honey?</a><a id="footer-blog-link" href="https://rakhmanov-afk.github.io/MyBlog/" target="_blank" rel="noopener">My Blog</a></div>
+        <div><h3 data-i18n="contact">Bog‘lanish</h3><a href="tel:+998915255446">+998 91 525 54 46</a><a href="mailto:kapital_11@mail.ru">kapital_11@mail.ru</a><a id="footer-portfolio-link" href="#" target="_blank" rel="noopener">Portfolio</a></div>
       </div>
-      <div class="container footer-bottom"><span>© 2026 Honey. Barcha huquqlar himoyalangan.</span><span>Sifatli va qulay paketlar</span></div>
+      <div class="container footer-bottom"><span data-i18n="copyright">© 2026 Honey. Barcha huquqlar himoyalangan.</span><span data-i18n="qualityPacks">Sifatli va qulay paketlar</span></div>
     </footer>
 
     <dialog class="modal" id="order-modal">
       <form class="modal-card" id="order-form">
-        <button class="modal-close" type="button" aria-label="Yopish">×</button>
-        <span class="section-kicker">Tez buyurtma</span>
-        <h2>Honey buyurtma qiling</h2>
-        <p>Ma’lumotlaringizni kiriting. Biz tez orada siz bilan bog‘lanamiz.</p>
-        <label>Ismingiz<input name="name" type="text" placeholder="Masalan: Aziz" required /></label>
-        <label>Telefon raqam<input name="phone" type="tel" placeholder="+998 90 123 45 67" required /></label>
-        <label>Paket hajmi
+        <button class="modal-close" type="button" aria-label="Yopish" data-i18n-aria="closeAria">×</button>
+        <span class="section-kicker" data-i18n="quickOrder">Tez buyurtma</span>
+        <h2 data-i18n="orderHoney">Honey buyurtma qiling</h2>
+        <p data-i18n="orderIntro">Ma’lumotlaringizni kiriting. Biz tez orada siz bilan bog‘lanamiz.</p>
+        <label><span data-i18n="name">Ismingiz</span><input name="name" type="text" placeholder="Masalan: Dilshod" required data-i18n-placeholder="namePlaceholder" /></label>
+        <label><span data-i18n="phone">Telefon raqam</span><input name="phone" type="tel" placeholder="+998 91 525 54 46" required /></label>
+        <label><span data-i18n="packSize">Paket hajmi</span>
           <select name="product" id="product-select" required>
-            <option value="">Tanlang</option>
-            <option>Kichkina paket — 15 dona</option>
-            <option>O‘rtacha paket — 36 dona</option>
-            <option>Katta paket — 120 dona</option>
+            <option value="" data-i18n="select">Tanlang</option>
+            <option value="Kichkina paket — 15 dona" data-i18n="smallPackOption">Kichkina paket — 15 dona</option>
+            <option value="O‘rtacha paket — 36 dona" data-i18n="mediumPackOption">O‘rtacha paket — 36 dona</option>
+            <option value="Katta paket — 120 dona" data-i18n="largePackOption">Katta paket — 120 dona</option>
           </select>
         </label>
-        <label>Izoh <span class="optional">(ixtiyoriy)</span><textarea name="message" rows="2" placeholder="Qo‘shimcha ma’lumot"></textarea></label>
-        <button class="button button-accent button-full" id="submit-order" type="submit">Buyurtmani yuborish</button>
-        <small class="form-note">Buyurtma Email yoki Telegram orqali yuboriladi.</small>
+        <label><span data-i18n="whichType">Qaysi turini buyurtma qilmoqchisiz?</span>
+          <select name="variant" id="variant-select" required>
+            <option value="" data-i18n="select">Tanlang</option>
+          </select>
+        </label>
+        <label><span data-i18n="comment">Izoh</span> <span class="optional" data-i18n="optional">(ixtiyoriy)</span><textarea name="message" rows="2" placeholder="Qo‘shimcha ma’lumot" data-i18n-placeholder="commentPlaceholder"></textarea></label>
+        <button class="button button-accent button-full" id="submit-order" type="submit" data-i18n="submitOrder">Buyurtmani yuborish</button>
+        <small class="form-note" data-i18n="formNote">Buyurtma Email yoki Telegram orqali yuboriladi.</small>
       </form>
+    </dialog>
+
+    <dialog class="gallery-modal" id="gallery-modal">
+      <div class="gallery-card">
+        <button class="gallery-close" type="button" aria-label="Galereyani yopish" data-i18n-aria="closeGalleryAria">×</button>
+        <div class="gallery-header">
+          <span class="section-kicker" data-i18n="productImages">Mahsulot rasmlari</span>
+          <h2 id="gallery-title" data-i18n="honeyPacks">Honey paketlari</h2>
+        </div>
+        <div class="gallery-stage">
+          <span class="gallery-placeholder" id="gallery-placeholder" data-i18n="loadingImage">Rasm yuklanmoqda...</span>
+          <img id="gallery-main-image" src="" alt="" />
+          <button class="gallery-nav gallery-prev" type="button" aria-label="Oldingi rasm" data-i18n-aria="previousImageAria">‹</button>
+          <button class="gallery-nav gallery-next" type="button" aria-label="Keyingi rasm" data-i18n-aria="nextImageAria">›</button>
+          <span class="gallery-counter" id="gallery-counter">1 / 5</span>
+        </div>
+        <div class="gallery-thumbnails" id="gallery-thumbnails" aria-label="Barcha rasmlar" data-i18n-aria="allImagesAria"></div>
+      </div>
     </dialog>
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
